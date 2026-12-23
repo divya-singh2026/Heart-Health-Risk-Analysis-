@@ -54,4 +54,5 @@ Your Name  - Divya Singh
   
 Data Analytics Project | Microsoft Excel
 
-Project Screenshot:
+
+Project Screenshot: https://github.com/divya-singh2026/Heart-Health-Risk-Analysis-/blob/main/HEART%20HEALTH%20%26%20RISK%20ANALYSIS.png
